@@ -12,6 +12,12 @@
       box-sizing: border-box;
     }
 
+    .clearfix::after{
+        content: "" ;
+        clear: both;
+        display: table;
+    }
+
     body {
       font-family: 'Inter', sans-serif;
       line-height: 1.6;
@@ -46,14 +52,24 @@
       border: 4px solid #fff;
       box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
     }
+    .img-left{
+        float: left;
+    }
+
+
+    .img-right{
+        float: right;
+    }
 
     .kolom-container {
       background-color: #f8fafc;
       padding: 10px;
       border-radius: 8px;
+      overflow: auto;
     }
 
     .kolom {
+        float: left;
       width: 31.33%;
       margin: 1%;
       padding: 20px;
@@ -66,6 +82,7 @@
     .gallery-container {
       padding: 10px;
       background-color: #f8fafc;
+      overflow:auto;
     }
 
     .gallery-item {
@@ -74,6 +91,7 @@
       margin: 10px;
       background-color: #eee;
       border: 2px solid #ddd;
+      float:left;
     }
 
     .gallery-item img {
@@ -96,24 +114,22 @@
 
   <h1>Eksperimen CSS Float</h1>
 
-  <section class="text-wrapping">
+  <section class="text-wrapping clearfix">
     <h2>1. Text Wrapping</h2>
-    <img src="https://picsum.photos/id/10/200/200" alt="Gambar 1">
+    <img src="https://picsum.photos/id/10/200/200" alt="Gambar 1" class="img-left">
     <p>
-      Lorem ipsum dolor sit amet consectetur, adipisicing elit. Illo, dolor, culpa blanditiis pariatur ut quos
-      voluptatum commodi atque, ipsa est odio! Perferendis rerum similique, blanditiis, voluptatibus exercitationem
-      soluta minus laboriosam unde odit quas minima optio commodi culpa pariatur, aliquid ducimus. Eos distinctio
-      nesciunt aspernatur minus reiciendis quas aperiam atque quae!
+      Lorem ipsum dolor sit amet consectetur adipisicing elit. Ipsam quidem totam id impedit animi incidunt blanditiis laboriosam magnam sit nihil. Corrupti, facere officia ipsam dicta nihil harum laborum iure! Amet dignissimos velit nostrum non repellat magnam officia quisquam, maiores similique illum ab, ullam quae, corrupti doloribus expedita ipsa. Nisi voluptatem, reiciendis veritatis saepe rem officia deleniti ipsum sed quidem nulla enim vero laborum recusandae expedita culpa perferendis rerum assumenda labore id temporibus! Autem aut et consequuntur incidunt magnam amet eligendi dolores! Sed doloribus tempora blanditiis cum minima minus corporis delectus harum, qui porro eum repellendus reprehenderit sapiente architecto ipsum aperiam, neque quod ut nulla necessitatibus provident! Accusamus aliquam quos non omnis numquam eveniet? Dolore quia maiores ducimus quam soluta velit! Repudiandae possimus, enim laboriosam nam tempora suscipit unde natus odio assumenda, quod impedit vel excepturi iure odit amet illo corporis. Expedita, reiciendis repellendus! Fugiat temporibus ipsa est quos officia distinctio! Consequatur ullam a voluptate ipsa, obcaecati numquam distinctio libero doloribus modi enim, neque nostrum assumenda laudantium adipisci officiis qui itaque hic tempore vel cum dolor nulla, ducimus recusandae. Voluptas illum doloribus optio, consequatur necessitatibus, et ipsam rerum, officiis laborum dicta perspiciatis? Minima esse dolorum porro eos quos numquam, illo voluptatibus dicta blanditiis a aut nostrum quam nemo nobis harum repudiandae iste at laboriosam aliquam molestias nihil obcaecati, sed quod vero? Corrupti quas libero obcaecati nihil consectetur sed culpa modi eligendi voluptatem? Saepe inventore soluta numquam temporibus quaerat voluptas placeat maxime expedita obcaecati voluptates, ut itaque minus culpa eum mollitia, nesciunt recusandae magnam. Beatae numquam quod neque ut saepe iusto at eveniet, maiores, praesentium quisquam cum, ipsa nesciunt! Minus quam tenetur repellendus non quo nobis sit dicta aspernatur, necessitatibus ab blanditiis et recusandae molestias. Qui maiores officiis commodi est incidunt odio laboriosam eum quod. Modi quisquam repellat iste nihil eveniet doloribus sit earum enim qui a deserunt itaque ex praesentium autem, vitae ad blanditiis reiciendis esse eius, dicta atque accusantium illo! Deleniti temporibus placeat aliquam nostrum numquam dicta unde, laborum, commodi voluptas debitis velit autem dignissimos voluptatum dolores veritatis inventore? Nostrum, velit natus? Alias accusantium veniam ipsam delectus, harum quidem, omnis officia ab eaque deserunt sint repudiandae! Optio fuga corrupti, officiis nisi dolorum rerum, quo placeat dignissimos facere repellendus ipsum illo soluta magnam? Perspiciatis quis assumenda optio accusantium quam dolorum ullam cum, quibusdam nulla ipsum delectus quod iste facilis possimus repellendus eaque provident recusandae libero. Blanditiis consequatur cum quibusdam assumenda quidem.
     </p>
-
-    <img src="https://picsum.photos/id/20/200/200" alt="Gambar 2">
+<br>
+    <img src="https://picsum.photos/id/20/200/200" alt="Gambar 2" class="img-right">
     <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Culpa, voluptatum optio! Iure nam aspernatur ipsam
       maxime architecto, exercitationem dolores voluptates quia delectus! Animi, illum iusto rerum est consectetur quis
       vel amet? Nesciunt, harum alias eum fugit nemo fuga sit suscipit unde perferendis necessitatibus earum, possimus
       similique ipsa voluptatem, hic eaque!
     </p>
-  </section>
 
+
+  </section>
   <section>
     <h2>2. Layout 3 Kolom</h2>
     <div class="kolom-container">
